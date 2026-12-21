@@ -5,6 +5,8 @@ MusiCX plant ein durchgehendes Radioprogramm aus einer kuratierten MP3-Bibliothe
 **Konzeptstand v0.1 · 21.12.2026**  
 Dieses Repository enthält die Planung. Es gibt noch keine lauffähige Anwendung.
 
+[Projektseite](https://markuskeller8200.github.io/markussxch-musicx/) · [Repository-Einstellungen](https://markuskeller8200.github.io/markussxch-musicx/einstellungen.html)
+
 ## Einstieg
 
 - [Gesamtkonzept und Umsetzung](docs/KONZEPT.md) beschreibt Systemgrenzen, Musikrotation und Pilotbetrieb.
