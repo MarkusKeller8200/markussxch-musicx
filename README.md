@@ -9,6 +9,8 @@ Dieses Repository enthält die Planung. Es gibt noch keine lauffähige Anwendung
 
 ## Einstieg
 
+[MusiCX Streaming](https://github.com/MarkusKeller8200/markussxch-musicx-streaming) übernimmt die Ausspielung mit Liquidsoap und Icecast. Core bleibt für die Planung zuständig.
+
 - [Gesamtkonzept und Umsetzung](docs/KONZEPT.md) beschreibt Systemgrenzen, Musikrotation und Pilotbetrieb.
 - [Datenaustausch v0.1](docs/SCHNITTSTELLEN.md) definiert den gemeinsamen Entwurf für Import, Programmübergabe und Rückmeldung.
 - [Beispiel eines Sendeplans](examples/sendeplan.json) zeigt das Datenformat mit fiktiven Medien.

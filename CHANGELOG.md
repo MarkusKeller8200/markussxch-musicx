@@ -6,4 +6,6 @@ Format angelehnt an [Keep a Changelog](https://keepachangelog.com/de/), Versione
 
 ## [Unveröffentlicht]
 
+- Verantwortung für Planung und Ausspielung im Gesamtkonzept abgegrenzt (#7).
+
 - Projektseite für MusiCX Core mit GitHub Pages und automatischem Einstellungsbericht (#1).

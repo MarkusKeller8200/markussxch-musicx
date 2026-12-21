@@ -1,5 +1,7 @@
 # Übergabe an einen neuen Chat – MusiCX – AI Musikstreaming
 
+**21.12.2026 · Architekturentscheid** – Core übergibt freigegebene Sendepläne an den eigenständigen Streamingdienst (#7). Liquidsoap und Icecast laufen dort. Der erste interne Test braucht weder Core noch Originalmusik.
+
 **21.12.2026 · GitHub Pages** – MusiCX Core erhält eine [Projektseite](https://markuskeller8200.github.io/markussxch-musicx/) mit Konzept, Beispielplan und Verweis auf MusiCX Streaming. Nur `site/` wird veröffentlicht. Der Workflow `pages` erzeugt zusätzlich `einstellungen.html`. Abnahme über Live-Seite und Konformitätsbericht #1.
 
 Stand: **JJJJ-MM-TT (hh:mm)** – ein Satz zum Stand (letztes Release, laufender Meilenstein, was im Beta-Test ist).
