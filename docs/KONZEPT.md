@@ -10,6 +10,10 @@ Ein Kanal soll 48 Stunden ohne Kontakt zur Planung ein abwechslungsreiches Progr
 
 Laut Bestandsangabe liegen rund 2’000 MP3 mit 320 kbit/s und insgesamt rund 21 GB vor. Interpret, Titel, Jahr, Genre, BPM, Camelot-Tonart und Cover sind gepflegt. Bei durchschnittlich 10,5 MB pro Datei sind dies rechnerisch höchstens rund 146 Stunden Audio. Cover und Tags belegen einen Teil des Platzes. Für die Planung zählt die gemessene Spielzeit pro Datei.
 
+## Ausspielung · Beschluss vom 21.12.2026
+
+MusiCX Streaming betreibt Liquidsoap und Icecast mit Docker Compose. AzuraCast dient nur als Vergleich. Core bestimmt die normale Reihenfolge. Der Streamingdienst prüft die Übergabe lokal und wählt Ersatztitel nur bei erschöpftem oder ungültigem Programm. TagStudioSX bleibt für die Originale zuständig. Der interne Teststream mit synthetischen Tönen prüft zunächst den Audioweg unabhängig von Core. Die [Schnittstelle](SCHNITTSTELLEN.md) bleibt unverändert.
+
 ## Systemgrenzen
 
 ```mermaid
